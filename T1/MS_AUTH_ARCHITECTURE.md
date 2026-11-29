@@ -237,9 +237,9 @@ El `SeedService` se ejecuta en `OnApplicationBootstrap` y solo inserta datos si 
 | `seller01` | `seller` | — | `3442f8959a84dea7ee197c632cb2df15` | `tesis-seller01-key-2026` |
 | `customer01` | `customer` | `9ef432eb6251297304e76186b10a928d` | — | `tesis-customer01-key-2026` |
 | `customer02` | `customer` | `ed0271e0b7da060a393796590e7b737a` | — | `tesis-customer02-key-2026` |
-| `customer3` | `customer` | `8886130db0ea6e9e70ba0b03d7c0d286` | — | `tesis-customer03-key-2026` |
-| `customer4` | `customer` | `6d6b50b66d79f80827b6d96751528d30` | — | `tesis-customer04-key-2026` |
-| `customer5` | `customer` | `65a227fbf7d798cdeadee8c0bea74993` | — | `tesis-customer05-key-2026` |
+| `customer03` | `customer` | `8886130db0ea6e9e70ba0b03d7c0d286` | — | `tesis-customer03-key-2026` |
+| `customer04` | `customer` | `6d6b50b66d79f80827b6d96751528d30` | — | `tesis-customer04-key-2026` |
+| `customer05` | `customer` | `65a227fbf7d798cdeadee8c0bea74993` | — | `tesis-customer05-key-2026` |
 
 ### API Keys expiradas (`is_active=true`, `expires_at` pasada — 2026-06/07)
 

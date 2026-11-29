@@ -156,19 +156,19 @@ export class SeedService implements OnApplicationBootstrap {
           plainKey: 'tesis-customer02-key-2026',
         },
         {
-          username: 'customer3',
+          username: 'customer03',
           role: 'customer',
           customer_id: '8886130db0ea6e9e70ba0b03d7c0d286',
           plainKey: 'tesis-customer03-key-2026',
         },
         {
-          username: 'customer4',
+          username: 'customer04',
           role: 'customer',
           customer_id: '6d6b50b66d79f80827b6d96751528d30',
           plainKey: 'tesis-customer04-key-2026',
         },
         {
-          username: 'customer5',
+          username: 'customer05',
           role: 'customer',
           customer_id: '65a227fbf7d798cdeadee8c0bea74993',
           plainKey: 'tesis-customer05-key-2026',
