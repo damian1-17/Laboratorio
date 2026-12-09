@@ -182,3 +182,11 @@ SELECT tabla, filas FROM (
 
 \echo ''
 \echo '=== Instalación completada exitosamente ==='
+
+-- =============================================================
+-- 5. TABLAS ADICIONALES OAUTH 2.0 (T5 y T6)
+-- =============================================================
+\echo ''
+\echo '>>> Ejecutando init-db.sql (tablas oauth_clients y oauth_tokens)...'
+\ir init-db.sql
+\echo '=== Tablas OAuth 2.0 listas ==='

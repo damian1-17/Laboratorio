@@ -33,14 +33,13 @@ El script [`setup_database.sql`](dataset/setup_database.sql) realiza automática
 2. Crea las 9 tablas principales del dataset con sus índices y llaves foráneas.
 3. Carga los 9 archivos CSV usando rutas relativas a `dataset/`.
 4. Muestra una verificación final con el conteo de filas por tabla.
+5. Ejecuta automáticamente [`init-db.sql`](dataset/init-db.sql) (`\ir init-db.sql`) al finalizar para crear las tablas `oauth_clients` y `oauth_tokens` requeridas por **T5** y **T6**.
 
-### Tablas adicionales para OAuth 2.0 (T5 y T6)
-
-Para crear explícitamente las tablas `oauth_clients` y `oauth_tokens` en `olist_ecommerce` (además del `synchronize` y *seed* automático al iniciar T5/T6):
-
-```powershell
-psql -U postgres -d olist_ecommerce -f "init-db.sql"
-```
+> Si necesitas ejecutar [`init-db.sql`](dataset/init-db.sql) de forma independiente en una base de datos ya existente:
+> ```powershell
+> cd dataset
+> psql -U postgres -d olist_ecommerce -f "init-db.sql"
+> ```
 
 ---
 
